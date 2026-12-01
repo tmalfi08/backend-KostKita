@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel
+database.sqlite
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.log
+.DS_Store
+uploads/
+storage/
